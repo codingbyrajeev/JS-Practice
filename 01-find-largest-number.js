@@ -7,4 +7,4 @@ function largestNumber(a,b){
     }
 
 }
-console.log(largestNumber(30,20));
+console.log(largestNumber(20,50));
