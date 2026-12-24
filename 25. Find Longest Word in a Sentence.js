@@ -24,3 +24,4 @@ function findLongestWord(sentence) {
 
 console.log(findLongestWord("I love learning JavaScript")); // উত্তৰ: "JavaScript"
 console.log(findLongestWord("Assam is very beautiful"));    // উত্তৰ: "beautiful"
+console.log(findLongestWord("hello how are you"));    // উত্তৰ: "beautiful"
