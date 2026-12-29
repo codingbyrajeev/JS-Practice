@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assam Career & Mock Test Portal</title>
+</head>
+<body>
+
+  <!-- ৱেবছাইটৰ শিৰোনাম -->
+  <header>
+    <h1>Assam Career & Mock Test Portal</h1>
+    <p>Latest Assam Govt Jobs & Free Practice Tests</p>
+    <hr>
+  </header>
+
+  <!-- অংশ ১: চৰকাৰী চাকৰিৰ তালিকা আৰু চাৰ্চ -->
+  <section id="jobs-section">
+    <h2>1. Latest Govt Jobs</h2>
+    <input type="text" id="jobSearch" placeholder="Search job (e.g. Police, ADRE, TET)...">
+    <div id="jobContainer"></div>
+  </section>
+
+  <hr>
+
+  <!-- অংশ ২: ফ্ৰী মক টেষ্ট (Quiz) -->
+  <section id="quiz-section">
+    <h2>2. Assam GK Free Mock Test</h2>
+    <p>Your Score: <strong id="score">0</strong></p>
+    <h3 id="questionText">Loading question...</h3>
+    <div id="optionsBox">
+      <button class="opt-btn">Option 1</button>
+      <button class="opt-btn">Option 2</button>
+      <button class="opt-btn">Option 3</button>
+      <button class="opt-btn">Option 4</button>
+    </div>
+    <p id="quizFeedback"></p>
+    <button id="nextQuestionBtn">Next Question</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
